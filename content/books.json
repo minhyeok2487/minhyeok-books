@@ -1,0 +1,6 @@
+{
+  "books": [
+    { "slug": "sample-book", "featured": true },
+    { "slug": "another-book", "featured": false }
+  ]
+}

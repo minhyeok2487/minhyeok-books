@@ -1,0 +1,7 @@
+{
+  "title": "TypeScript Handbook",
+  "description": "Learn TypeScript from the ground up. Master types, interfaces, generics, and advanced patterns for building robust applications.",
+  "author": "MyBooks Team",
+  "coverImage": "/covers/another-book.png",
+  "tags": ["typescript", "programming"]
+}
